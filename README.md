@@ -35,6 +35,8 @@ This repository serves as a technical learning journal containing session highli
 
 Practical exercises, code, and computational results will be documented as the work progresses.
 
+**Day 2 learning notes and completed exercise findings:** [Day 2 – Learning Notes and Results](notebooks/day-02-chemoinformatics/README.md).
+
 ### Day 3 – Biopython
 
 **Key learning focus:**
