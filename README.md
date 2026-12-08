@@ -33,8 +33,6 @@ This repository serves as a technical learning journal containing session highli
 
 **Practical environment:** Google Colab and RDKit.
 
-Practical exercises, code, and computational results will be documented as the work progresses.
-
 **Day 2 learning notes and completed exercise findings:** [Day 2 – Learning Notes and Results](notebooks/day-02-chemoinformatics/README.md).
 
 ### Day 3 – Biopython
@@ -87,7 +85,9 @@ Practical exercises, code, and computational results will be documented as the w
 | Version control and sharing | GitHub |
 | Machine learning | Python-based ML tools |
 
-## Repository Structure
+## Planned Repository Structure
+
+The following is the intended organization for the learning materials. Additional folders will be added as the corresponding bootcamp exercises are completed.
 
 ```text
 theinsilicolabs-cadd-bootcamp-learning/
