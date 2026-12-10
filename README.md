@@ -44,6 +44,8 @@ This repository serves as a technical learning journal containing session highli
 
 **Practical environment:** Google Colab and Biopython.
 
+**Day 3 learning notes and completed exercise findings:** [Day 3 – Biopython Learning Notes and Results](notebooks/day-03-biopython/README.md).
+
 ### Day 4 – Linux Fundamentals & Molecular Dynamics
 
 **Key learning focus:**
